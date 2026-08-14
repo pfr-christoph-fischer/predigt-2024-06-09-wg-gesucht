@@ -10,9 +10,9 @@ series: Trinitatiszeit 2024
 summary: "Gott sucht Mitbewohner:innen. Die dürfen ihm ganz nahe sein--dem besten Mitbewohner ever! Nur, wer kommt da überhaupt in Frage? Die meisten scheiden wahrscheinlich schon von vornherein aus, oder?"
 source: pfarrplaner
 source_id: "80@planer.pfarr.tools"
-cover: cover.
+cover: wg-gesucht.jpg
 cover_alt: "Titelbild zur Predigt \"WG gesucht\"."
-audio: audio.mp3
+audio: wg-gesucht.mp3
 audio_duration: "14:32"
 legacy_id: 446
 events:
